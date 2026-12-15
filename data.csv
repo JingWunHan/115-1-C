@@ -1,0 +1,21 @@
+import pandas as pd
+
+# 1. 預設整數索引 Series
+s1 = pd.Series([10, 20, 30, 40])
+print(s1)
+
+# 2. 自訂索引 Series
+s2 = pd.Series([10, 20, 30, 40], index=["a", "b", "c", "d"])
+print(s2)
+
+# 3. 從字典建立 Series（key 會成為 index）
+s3 = pd.Series({"Amy": 88, "Bob": 92, "Cathy": 79})
+print(s3)
+
+# 4. 將 Series 轉為 dict
+a = pd.Series([10, 20], index=["A", "B"])
+print(a.to_dict())
+
+# 5. 讀取 CSV（需確保同資料夾有 data.csv）
+df = pd.read_csv("data.csv")
+print(df)
